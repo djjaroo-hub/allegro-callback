@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><title>allegro-callback</title>
+<p>Przekierowuję… Jeśli nic się nie dzieje, kliknij <a id="go" href="#">tutaj</a>.</p>
+<script>
+  const dest='magscanner://allegro-callback'+(location.search||'');
+  document.getElementById('go').href=dest;
+  setTimeout(()=>location.replace(dest),30);
+</script>
